@@ -660,6 +660,10 @@ a.pub-title:hover::after { border-color: var(--accent); color: var(--accent); }
    two language pills stay side by side instead of breaking apart. */
 .pub-langs .lang-label { margin-right: .1rem; }
 
+/* Companion software: same control, tagged APP and CODE rather than PDF. */
+.pub-apps a::after { content: "APP"; }
+.pub-apps a.src::after { content: "CODE"; }
+
 /* Video demonstrations: same control, a play mark instead of the PDF tag. */
 .pub-videos a::after { content: none; }
 .pub-videos a::before {
